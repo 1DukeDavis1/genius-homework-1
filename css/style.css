@@ -1,0 +1,196 @@
+@font-face {
+  font-display: swap;
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 400;
+  src: url('../fonts/roboto-v51-latin-regular.woff2') format('woff2');
+}
+
+@font-face {
+  font-display: swap;
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 600;
+  src: url('../fonts/roboto-v51-latin-600.woff2') format('woff2');
+}
+
+@font-face {
+  font-display: swap;
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 700;
+  src: url('../fonts/roboto-v51-latin-700.woff2') format('woff2');
+}
+
+@font-face {
+  font-display: swap;
+  font-family: 'Play';
+  font-style: normal;
+  font-weight: 700;
+  src: url('../fonts/play-v21-latin-700.woff2') format('woff2');
+}
+
+:root {
+  --color-brand: #2b7fff;
+  --primary-color: #011c44;
+  --background-color: #ffffff;
+  --privacy-color: #747272;
+  --font-family: 'Roboto', sans-serif;
+  --secondary-font-family: 'Play', sans-serif;
+}
+
+/* Base */
+body {
+  color: var(--primary-color);
+  font-family: var(--font-family);
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 1.7;
+}
+
+address {
+  font-style: normal;
+}
+
+ul {
+  list-style-type: none;
+}
+
+/* Button */
+.button {
+  color: var(--background-color);
+  font-weight: 600;
+  background-color: var(--color-brand);
+  border: 2px solid var(--color-brand);
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.button:hover {
+  color: var(--color-brand);
+  background-color: transparent;
+}
+
+/*Link*/
+.link {
+  color: var(--primary-color);
+  text-decoration: none;
+}
+
+.link:hover {
+  color: var(--color-brand);
+  font-weight: 700;
+}
+
+/* Hero */
+.hero-title {
+  color: var(--color-brand);
+  font-family: var(--secondary-font-family);
+  font-size: 140px;
+  font-weight: 700;
+}
+
+/* Transformations section */
+.transformation-title {
+  color: var(--primary-color);
+  font-family: var(--secondary-font-family);
+  text-align: left;
+  font-size: 64px;
+  font-weight: 700;
+}
+
+.transformation-title .accent {
+  color: var(--color-brand);
+}
+
+.transformation-text {
+  font-size: 22px;
+}
+
+.transformation-text .accent {
+  font-weight: 600;
+}
+
+/* Advantages section */
+
+.advantages-title {
+  color: var(--primary-color);
+  font-family: var(--secondary-font-family);
+  text-align: center;
+  font-size: 64px;
+  font-weight: 700;
+}
+
+.advantages-title .accent {
+  color: var(--color-brand);
+}
+
+.advantages-text {
+  font-size: 18px;
+  font-weight: 400;
+}
+
+/* Procedures section */
+
+.procedures-title {
+  color: var(--primary-color);
+  font-family: var(--secondary-font-family);
+  text-align: center;
+  font-size: 64px;
+  font-weight: 700;
+}
+
+.procedures-title .accent {
+  color: var(--color-brand);
+}
+
+.procedures-text {
+  color: var(--background-color);
+  font-size: 22px;
+}
+
+/* Map and blank section */
+
+.map-title {
+  color: var(--primary-color);
+  font-family: var(--secondary-font-family);
+  text-align: center;
+  font-size: 64px;
+  font-weight: 700;
+}
+
+.map-title .accent {
+  color: var(--color-brand);
+}
+
+.blank-text {
+  color: var(--background-color);
+  font-weight: 600;
+  font-size: 22px;
+}
+
+.blank-text .accent {
+  color: var(--color-brand);
+}
+
+.privacy-text {
+  color: var(--privacy-color);
+  font-size: 12px;
+}
+
+/* Footer */
+.footer-link {
+  color: var(--background-color);
+  text-decoration: none;
+}
+
+.footer-link:hover {
+  color: var(--color-brand);
+  font-weight: 700;
+}
+
+.address-copyright {
+  color: var(--privacy-color);
+  font-size: 13px;
+  text-decoration: none;
+}
